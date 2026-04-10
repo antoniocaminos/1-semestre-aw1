@@ -1,0 +1,143 @@
+<!DOCTYPE html> <!-- Indica al navegador que usamos HTML5 -->
+
+<html lang="es"> <!-- Elemento raíz de la página, idioma español -->
+
+<head> <!-- Configuración de la página (no visible) -->
+
+    <meta charset="utf-8"> <!-- Permite usar caracteres especiales como ñ, tildes -->
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> <!-- Compatibilidad con navegadores antiguos (Internet Explorer) -->
+
+    <title>Clase 1 - HTML</title> <!-- Título que aparece en la pestaña del navegador -->
+
+    <meta name="description" content="Página de ejemplo para aprender HTML"> <!-- Descripción para buscadores -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Hace que la página sea responsive -->
+
+    <link rel="stylesheet" href="styles.css"> <!-- Vincula un archivo CSS externo -->
+
+</head>
+
+<body> <!-- Contenido visible de la página -->
+
+    <!-- ========================= -->
+    <!-- TÍTULOS Y TEXTO -->
+    <!-- ========================= -->
+
+    <h1>Mi primera página web</h1> <!-- Título principal -->
+    <h2>Subtítulo</h2> <!-- Subtítulo -->
+    <h3>Sección</h3> <!-- Título más pequeño -->
+
+    <p>Esto es un párrafo</p> <!-- Párrafo de texto -->
+
+    <p>
+        Este texto tiene 
+        <b>negrita</b> <!-- Texto en negrita -->
+        y 
+        <i>cursiva</i> <!-- Texto en cursiva -->
+    </p>
+
+    <!-- ========================= -->
+    <!-- LISTAS -->
+    <!-- ========================= -->
+
+    <h2>Lista de compras</h2>
+
+    <ul> <!-- Lista desordenada -->
+        <li>Manzana</li> <!-- Elemento de lista -->
+        <li>Banana</li>
+        <li>Naranja</li>
+    </ul>
+
+    <h2>Pasos</h2>
+
+    <ol> <!-- Lista ordenada -->
+        <li>Encender la PC</li>
+        <li>Abrir VS Code</li>
+        <li>Crear archivo HTML</li>
+    </ol>
+
+    <!-- ========================= -->
+    <!-- ENLACES -->
+    <!-- ========================= -->
+
+    <h2>Enlaces</h2>
+
+    <a href="https://www.google.com" >Ir a Google</a> <!-- Enlace a otra página -->
+
+    <br><p>salto</p><br> <!-- Salto de línea -->
+
+    <a href="https://www.google.com" target="_blank">
+        Abrir Google en otra pestaña
+    </a> <!-- target="_blank" abre en nueva pestaña -->
+
+    <!-- ========================= -->
+    <!-- IMÁGENES -->
+    <!-- ========================= -->
+
+    <h2>Imagen</h2>
+
+    <img src="https://i.pinimg.com/736x/d4/c7/70/d4c7700921af4fe5e81903fb57212e6d.jpg" alt="Imagen de ejemplo">
+    <!-- src = ruta de la imagen -->
+    <!-- alt = texto alternativo -->
+
+    <!-- ========================= -->
+    <!-- DIV Y ATRIBUTOS -->
+    <!-- ========================= -->
+
+    <div class="contenedor"> <!-- Contenedor genérico -->
+        
+        <h2>Sección dentro de un div</h2>
+
+        <p id="parrafo1">Este párrafo tiene un id</p> <!-- id único -->
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- FORMULARIO -->
+    <!-- ========================= -->
+
+    <h2>Formulario</h2>
+
+    <form action="" method="GET"> <!-- Formulario, GET muestra datos en la URL -->
+
+        <label>Nombre:</label><br> <!-- Etiqueta del input -->
+        <input type="text" name="nombre"><br><br> <!-- Campo de texto -->
+
+        <label>Apellido:</label><br>
+        <input type="text" name="apellido"><br><br>
+
+        <label>Edad:</label><br>
+        <input type="number" name="edad"><br><br> <!-- Campo numérico -->
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br> <!-- Valida formato de email -->
+
+        <label>Contraseña:</label><br>
+        <input type="password" name="password"><br><br> <!-- Oculta caracteres -->
+
+        <label>Género:</label><br>
+        <input type="radio" name="genero" value="masculino"> Masculino<br>
+        <input type="radio" name="genero" value="femenino"> Femenino<br><br>
+        <!-- Radio permite elegir solo una opción -->
+
+        <label>Hobbies:</label><br>
+        <input type="checkbox" name="hobby" value="deporte"> Deporte<br>
+        <input type="checkbox" name="hobby" value="musica"> Música<br><br>
+        <!-- Checkbox permite múltiples opciones -->
+
+        <button type="submit">Enviar</button> <!-- Botón para enviar el formulario -->
+
+    </form>
+
+    <!-- ========================= -->
+    <!-- SCRIPT -->
+    <!-- ========================= -->
+
+    <script src="app.js" async defer></script>
+    <!-- Vincula un archivo JavaScript -->
+    <!-- async y defer optimizan la carga del script -->
+
+</body>
+
+</html> <!-- Fin del documento -->
